@@ -1,0 +1,2 @@
+[console_scripts]
+analizador = analizador_texto:main

@@ -1,0 +1,4 @@
+Python es un lenguaje de programación.
+Python es fácil de aprender.
+Python es muy popular.
+El aprendizaje de Python es rápido.

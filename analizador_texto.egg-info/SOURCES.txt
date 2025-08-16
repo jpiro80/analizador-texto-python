@@ -1,0 +1,8 @@
+analizador_texto.py
+setup.py
+analizador_texto.egg-info/PKG-INFO
+analizador_texto.egg-info/SOURCES.txt
+analizador_texto.egg-info/dependency_links.txt
+analizador_texto.egg-info/entry_points.txt
+analizador_texto.egg-info/requires.txt
+analizador_texto.egg-info/top_level.txt
